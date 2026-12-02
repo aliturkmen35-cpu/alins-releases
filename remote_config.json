@@ -7,13 +7,13 @@
 
                         ],
     "announcement":  null,
-    "latestVersion":  "1.0.0",
-    "changelog":  "İlk sürüm: ücretsiz dünya kanalları, M3U/Xtream, EPG rehberi, kumanda desteği, otomatik güncelleme",
+    "latestVersion":  "1.0.2",
+    "changelog":  "TV: tek Geri tek adım; ülke ve dil adları Türkçe, Türkiye en üstte; seçim listesinde belirgin odak.",
     "downloads":  {
-                      "android-arm64":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.0/alins-1.0.0-arm64.apk",
-                      "android-armv7":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.0/alins-1.0.0-armv7.apk",
-                      "android-x64":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.0/alins-1.0.0-x64.apk",
-                      "android-universal":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.0/alins-1.0.0.apk",
-                      "windows":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.0/alins-1.0.0-windows.zip"
+                      "android-arm64":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.2/alins-1.0.2-arm64.apk",
+                      "android-armv7":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.2/alins-1.0.2-armv7.apk",
+                      "android-x64":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.2/alins-1.0.2-x64.apk",
+                      "android-universal":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.2/alins-1.0.2.apk",
+                      "windows":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.2/alins-1.0.2-windows.zip"
                   }
 }
