@@ -7,13 +7,13 @@
 
                         ],
     "announcement":  null,
-    "latestVersion":  "1.0.4",
-    "changelog":  "Çalışmayan kanallar listeden kaldırıldı: yanıt vermeyen yayınlar ayıklanıyor, liste sadeleşti.",
+    "latestVersion":  "1.0.5",
+    "changelog":  "Kumanda deneyimi: seçtiğin ülke/dil/kategori hatırlanır; oynatıcıdan dönünce son izlediğin kanal seçili gelir; oynatıcıdaki kanal listesi seçtiğin filtreyi gösterir; uzun listede Geri ile başa dönülür; açılmayan yayında OK ile tekrar denenir.",
     "downloads":  {
-                      "android-arm64":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.4/alins-1.0.4-arm64.apk",
-                      "android-armv7":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.4/alins-1.0.4-armv7.apk",
-                      "android-x64":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.4/alins-1.0.4-x64.apk",
-                      "android-universal":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.4/alins-1.0.4.apk",
-                      "windows":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.4/alins-1.0.4-windows.zip"
+                      "android-arm64":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.5/alins-1.0.5-arm64.apk",
+                      "android-armv7":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.5/alins-1.0.5-armv7.apk",
+                      "android-x64":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.5/alins-1.0.5-x64.apk",
+                      "android-universal":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.5/alins-1.0.5.apk",
+                      "windows":  "https://github.com/aliturkmen35-cpu/alins-releases/releases/download/v1.0.5/alins-1.0.5-windows.zip"
                   }
 }
